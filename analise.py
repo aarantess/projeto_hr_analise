@@ -180,5 +180,4 @@ if __name__ == "__main__":
     identificar_outliers(df1)
     gerar_graficos(df1, media_departamento)
 
-    print("\nAnálise concluída. Use os resultados acima e os gráficos gerados")
-    print("para preencher a seção de resultados do README.md.")
+    print("\nAnálise concluída.")
