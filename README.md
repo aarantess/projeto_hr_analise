@@ -143,22 +143,7 @@ projeto-hr-analise/
 
 ---
 
-# 8. Vídeo de Apresentação
-
-**Link do vídeo:** *(inserir aqui)*
-
-O vídeo apresenta:
-
-- objetivo da análise;
-- consultas SQL utilizadas;
-- exploração dos dados em Python;
-- interpretação dos gráficos;
-- principais insights encontrados;
-- conclusões obtidas.
-
----
-
-# 9. Sugestões de Melhorias
+# 8. Sugestões de Melhorias
 
 Como evolução deste projeto, podem ser implementadas as seguintes melhorias:
 
